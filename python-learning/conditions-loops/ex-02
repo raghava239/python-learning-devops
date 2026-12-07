@@ -1,0 +1,7 @@
+cpu_usage = 75
+memory_usage = 85
+
+if cpu_usage < 80 and memory_usage < 90:
+    print("Server is healthy")
+else:
+    print("Server needs attention")

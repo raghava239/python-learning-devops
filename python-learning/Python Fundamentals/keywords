@@ -1,0 +1,3 @@
+## for sum no brackets needed and $ needed
+## Python also executes from top to bottom
+## to print class or type of variable value use print(type(varaible_key))

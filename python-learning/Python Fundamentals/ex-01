@@ -1,0 +1,7 @@
+server_name = "web-server-01"
+cpu_usage = 75.5
+memory_usage = 80
+
+print(server_name)
+print(cpu_usage)
+print(memory_usage)

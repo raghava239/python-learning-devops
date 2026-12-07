@@ -1,0 +1,7 @@
+cpu_usage = 75.5
+server_name = "web-server-01"
+is_running = True
+
+print(type(cpu_usage))
+print(type(server_name))
+print(type(is_running))

@@ -1,0 +1,5 @@
+server_name = input("Enter server name")
+cpu_usage = input("Enter CPU usage")
+
+print("Server Name: ", server_name)
+print("CPU Usage: ", cpu_usage)

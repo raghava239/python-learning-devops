@@ -1,0 +1,4 @@
+cpu_usage = input("Enter your CPU usage: ")
+
+print(cpu_usage)
+print(type(cpu_usage))

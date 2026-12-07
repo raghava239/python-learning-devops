@@ -1,0 +1,8 @@
+cpu_usage = 85
+memory_usage = 60
+
+print(cpu_usage + memory_usage)
+print(cpu_usage - memory_usage)
+print(cpu_usage * 2)
+print(cpu_usage / 2)
+print(cpu_usage % 10)

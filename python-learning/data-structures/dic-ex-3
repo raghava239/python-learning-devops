@@ -1,0 +1,7 @@
+server = {
+    "name": "web-01",
+    "cpu": 75
+}
+
+server["cpu"] = 90
+print(server["cpu"])

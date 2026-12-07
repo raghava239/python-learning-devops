@@ -1,0 +1,4 @@
+servers = ["web-01", "web-02"]
+servers.append("web-03")
+
+print(servers)

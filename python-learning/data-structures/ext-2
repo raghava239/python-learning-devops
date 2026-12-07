@@ -1,0 +1,5 @@
+servers = ("web-01", "web-02", "db-01")
+
+servers[1] = "app-01"
+
+print(servers)
